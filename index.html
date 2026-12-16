@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>点灯之地 LAMPLIGHTER · 拂晓之间海雾村的周末酒吧 | Est. 2021</title>
+<meta name="description" content="点灯之地 LAMPLIGHTER，开在《最终幻想14》拂晓之间海雾村 6 区 6 号房的一间玩家自建酒吧。每周五、周六 19:00–23:00 营业，有手调鸡尾酒、藏酒、管弦乐琴与现场演奏。" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231a120b'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='28' fill='%23d9a13f'%3EDL%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/styles.css?v=68" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- 顶部滚动字条 -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>手调鸡尾酒 ✦ 单一麦芽威士忌 ✦ 精酿啤酒 ✦ 佐酒小食 ✦ 管弦乐琴点播 ✦ 现场演奏 ✦ 门口留言簿 ✦ 手调鸡尾酒 ✦ 单一麦芽威士忌 ✦ 精酿啤酒 ✦ 佐酒小食 ✦ 管弦乐琴点播 ✦ 现场演奏 ✦ 门口留言簿 ✦</span>
+    <span>手调鸡尾酒 ✦ 单一麦芽威士忌 ✦ 精酿啤酒 ✦ 佐酒小食 ✦ 管弦乐琴点播 ✦ 现场演奏 ✦ 门口留言簿 ✦ 手调鸡尾酒 ✦ 单一麦芽威士忌 ✦ 精酿啤酒 ✦ 佐酒小食 ✦ 管弦乐琴点播 ✦ 现场演奏 ✦ 门口留言簿 ✦</span>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="点灯之地首页">
+      <span class="brand__mark">DL</span>
+      <span class="brand__text">
+        <strong>点灯之地</strong>
+        <em>LAMPLIGHTER</em>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">关于</a>
+      <a href="#hours">营业时间</a>
+      <a href="#services">服务项目</a>
+      <a href="#menu">酒单</a>
+      <a href="#live">现场</a>
+      <a href="#guestbook">留言簿</a>
+      <a href="#visit">到店</a>
+    </nav>
+
+    <div class="header__actions">
+      <span class="btn btn--ghost header__phone">周五 · 周六 19:00</span>
+      <a class="btn btn--solid" href="#visit">到店指南</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="par-bg par-bg--hero" aria-hidden="true"></div>
+
+    <div class="hero__frame" aria-hidden="true">
+      <span class="corner corner--tl"></span>
+      <span class="corner corner--tr"></span>
+      <span class="corner corner--bl"></span>
+      <span class="corner corner--br"></span>
+    </div>
+
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow eyebrow--light">
+          <span class="rule"></span>SINCE 2021 · MIST
+        </p>
+
+        <h1 class="hero__title" id="heroTitle">
+          <span class="hero__cn">点灯之地</span>
+          <span class="hero__en">Lamplighter</span>
+        </h1>
+
+        <p class="hero__lead">
+          风路过街口，阳光翻过墙头。<br />
+          暮色四合，烛光温柔。<br />
+          门铃声轻响，谁拿故事换酒。
+        </p>
+
+        <div class="hero__meta">
+          <span class="meta-chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            拂晓之间 · 海雾村 6 区 6 号房
+          </span>
+          <span class="meta-chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+            周五、周六 19:00 — 23:00
+          </span>
+        </div>
+
+        <div class="hero__cta">
+          <a class="btn btn--solid btn--lg" href="#menu">看看酒单</a>
+          <a class="btn btn--outline btn--lg" href="#visit">到店指南</a>
+        </div>
+      </div>
+
+      <aside class="hero__card" aria-label="今晚营业信息">
+        <div class="hero__card-head">
+          <span>TONIGHT</span>
+          <span id="heroStatus" class="status status--dark">营业中</span>
+        </div>
+        <p class="hero__card-day" id="heroDay">周一 · 12 月 14 日</p>
+        <p class="hero__card-act">今日店休<br /><em>周五 19:00 营业</em></p>
+        <div class="hero__card-foot">
+          <span>LAST CALL</span>
+          <span class="dash"></span>
+          <span>22:30</span>
+        </div>
+        <div class="hero__stamp" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="stampPath" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" /></defs>
+            <text><textPath href="#stampPath" startOffset="0%">LAMPLIGHTER · EST. 2021 · MIST · </textPath></text>
+            <circle cx="60" cy="60" r="34" />
+            <text x="60" y="57" text-anchor="middle" class="stamp-mid">SINCE</text>
+            <text x="60" y="77" text-anchor="middle" class="stamp-year">2021</text>
+          </svg>
+        </div>
+      </aside>
+    </div>
+
+    <a class="hero__scroll" href="#about" aria-label="向下浏览">
+      <span>SCROLL</span>
+      <i aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ============ 滚动分隔带 ============ -->
+  <div class="band" aria-hidden="true">
+    <div class="band__track">
+      <span>HAND-CRAFTED COCKTAILS</span><b>✦</b>
+      <span>SINGLE MALT WHISKY</span><b>✦</b>
+      <span>ORCHESTRION &amp; LIVE MUSIC</span><b>✦</b>
+      <span>EST. 2021</span><b>✦</b>
+      <span>HAND-CRAFTED COCKTAILS</span><b>✦</b>
+      <span>SINGLE MALT WHISKY</span><b>✦</b>
+      <span>ORCHESTRION &amp; LIVE MUSIC</span><b>✦</b>
+      <span>EST. 2021</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- ============ 关于 / 简介 ============ -->
+  <section class="section about" id="about">
+    <div class="wrap about__grid">
+      <div class="about__media reveal">
+        <figure class="photo photo--tilt photo-wall">
+          <img id="wallImg" src="assets/img/photo-01.jpg" alt="夜里的木屋门口，雨棚下亮着暖光的窗，地上是砖铺的小路" />
+          <figcaption id="wallCap">No.01 — 门口那盏灯，2021 年亮到现在</figcaption>
+          <button class="photo-wall__arrow photo-wall__arrow--prev" id="wallPrev" type="button" aria-label="上一张照片">‹</button>
+          <button class="photo-wall__arrow photo-wall__arrow--next" id="wallNext" type="button" aria-label="下一张照片">›</button>
+          <span class="photo-wall__count" id="wallIdx">01 / 07</span>
+        </figure>
+
+        <figure class="photo photo--small photo-wall__peek">
+          <img src="assets/img/photo-bar.jpg" alt="吧台上的烛火、威士忌与黄铜量酒器" loading="lazy" />
+        </figure>
+
+        <div class="about__badge" aria-hidden="true">
+          <strong>06</strong>
+          <span>MIST<br />LAMPLIGHTER</span>
+        </div>
+      </div>
+
+      <div class="about__body">
+        <p class="eyebrow reveal"><span class="rule"></span>OUR STORY · 关于我们</p>
+        <h2 class="section__title reveal">一间安静的小酒吧</h2>
+
+        <div class="about__text reveal">
+          <p class="dropcap">
+            点灯之地是从一盏灯开始的。2021 年的某个周五，我们在门口把它点起来；从那以后，每个周末的深夜，它都替晚归的人亮着。
+          </p>
+          <p>
+            我们不追求热闹。店里只有二十四个座位、一台管弦乐琴、一位愿意听你说话的店长。冰块是每天傍晚现凿的，苦精是自己泡的，连花生米都用铁锅慢慢烘。你可以点一杯经典，也可以只说一句“今天有点累”，剩下的交给我们。
+          </p>
+          <blockquote class="quote">
+            “灯是给晚归的人留的。<br />只要还有一个人没坐下，这盏灯就不灭。”
+            <cite>—— 店长</cite>
+          </blockquote>
+        </div>
+
+        <ul class="stats reveal">
+          <li><strong data-count="5">5</strong><span>年营业</span></li>
+          <li><strong data-count="120" data-suffix="+">120+</strong><span>款藏酒</span></li>
+          <li><strong data-count="24">24</strong><span>个座位</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 营业时间 + 地址 ============ -->
+  <section class="section hours" id="hours">
+    <div class="par-bg par-bg--hours" aria-hidden="true"></div>
+
+    <div class="wrap hours__grid">
+      <div class="hours__intro">
+        <p class="eyebrow eyebrow--light reveal"><span class="rule"></span>OPENING HOURS</p>
+        <h2 class="section__title section__title--light reveal">营业时间</h2>
+        <p class="hours__desc reveal">
+          一周只营业两晚。<br />
+          其余的日子，擦杯子、修琴、去海边吹风。
+        </p>
+
+        <div class="hours__status reveal">
+          <span class="status" id="statusPill">营业中</span>
+          <span class="hours__status-text" id="statusText">灯已经亮了，欢迎进来坐。</span>
+        </div>
+
+        <div class="hours__contact reveal">
+          <p><span>服务器</span>拂晓之间</p>
+          <p><span>房区</span>海雾村 6 区 6 号房</p>
+          <p><span>营业</span>每周五、周六 19:00 — 23:00</p>
+        </div>
+
+        <button class="link-btn js-copy-address reveal" type="button">
+          复制地址
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+        </button>
+      </div>
+
+      <div class="hours__panel reveal">
+        <div class="panel__head">
+          <span>WEEKLY SCHEDULE</span>
+          <span class="panel__no">NO. 06-06</span>
+        </div>
+        <ul class="hours-list" id="hoursList">
+          <li data-day="1"><span class="hours-list__day">周一 <em>MON</em></span><span class="hours-list__time hours-list__time--closed">店休</span></li>
+          <li data-day="2"><span class="hours-list__day">周二 <em>TUE</em></span><span class="hours-list__time hours-list__time--closed">店休</span></li>
+          <li data-day="3"><span class="hours-list__day">周三 <em>WED</em></span><span class="hours-list__time hours-list__time--closed">店休</span></li>
+          <li data-day="4"><span class="hours-list__day">周四 <em>THU</em></span><span class="hours-list__time hours-list__time--closed">店休</span></li>
+          <li data-day="5"><span class="hours-list__day">周五 <em>FRI</em></span><span class="hours-list__time">19:00 – 23:00</span></li>
+          <li data-day="6"><span class="hours-list__day">周六 <em>SAT</em></span><span class="hours-list__time">19:00 – 23:00</span></li>
+          <li data-day="0"><span class="hours-list__day">周日 <em>SUN</em></span><span class="hours-list__time hours-list__time--closed">店休</span></li>
+        </ul>
+        <div class="panel__foot">
+          <p>打烊前 30 分钟停止点单。</p>
+          <p class="panel__note">版本更新或活动期间如有调整，以门口留言簿公告为准</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 服务项目 ============ -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow reveal"><span class="rule"></span>WHAT WE SERVE</p>
+          <h2 class="section__title reveal">服务项目</h2>
+        </div>
+        <p class="section__sub reveal" id="servicesSub">
+          从一杯酒到一整晚。剩下的时间，随便你怎么用。
+        </p>
+      </header>
+
+      <div class="service-grid" id="serviceGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ 酒单 ============ -->
+  <section class="section menu" id="menu">
+    <div class="par-bg par-bg--menu" aria-hidden="true"></div>
+    <div class="wrap">
+      <header class="section__head section__head--center">
+        <p class="eyebrow reveal"><span class="rule"></span>THE LIST</p>
+        <h2 class="section__title reveal">今夜酒单</h2>
+      </header>
+
+      <!-- 分类按钮由 js/menu.js 的数据生成，渲染见 js/menu-view.js -->
+      <div class="menu-tabs reveal" id="menuTabs" role="tablist" aria-label="酒单分类"></div>
+
+      <div class="menu-book reveal">
+        <div class="menu-book__col">
+          <h3 class="menu-book__title" id="menuTitle">The List · 今夜全单</h3>
+          <ul class="menu-list" id="menuList">
+          </ul>
+          <p class="menu-empty" id="menuEmpty" hidden>这个分类今晚暂时空着，问问店长吧。</p>
+        </div>
+
+        <aside class="menu-book__aside">
+          <div class="aside-card">
+            <p class="aside-card__label">HOUSE RULE</p>
+            <h4>店里的几条规矩</h4>
+            <ol>
+              <li>不劝酒，也不催你走。</li>
+              <li>演出时请收起坐骑与宠物。</li>
+              <li>店内请勿使用技能特效。</li>
+              <li>离开时记得说一声晚安。</li>
+            </ol>
+          </div>
+          <div class="aside-card aside-card--dark">
+            <p class="aside-card__label">OPENING HOUR</p>
+            <p class="aside-card__big">19:00<br />—23:00</p>
+            <p class="aside-card__small">周五 · 周六 两晚</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 现场演出 ============ -->
+  <section class="section live" id="live">
+    <div class="wrap live__grid">
+      <div class="live__media reveal">
+        <img src="assets/img/live-bard.jpg" alt="店里有人在弹竖琴，暖黄提灯与木梁" loading="lazy" />
+        <div class="live__caption">
+          <span>OPEN STAGE · 每周五、六</span>
+          <span>不插电 · 不扩声</span>
+        </div>
+      </div>
+
+      <div class="live__body">
+        <p class="eyebrow reveal"><span class="rule"></span>OPEN STAGE</p>
+        <h2 class="section__title reveal">开放舞台</h2>
+        <p class="live__desc reveal">
+          舞台只有两平米，一台走音的旧钢琴，一把借来的竖琴。我们没有驻店琴师——坐在那上面弹琴的，多半是今晚恰好来了兴致的客人。
+        </p>
+
+        <ul class="live-list reveal">
+          <li>
+            <span class="live-list__day">报名 <em>SIGN UP</em></span>
+            <span class="live-list__act">走到吧台说一声就行 <em>Just Ask</em></span>
+            <span class="live-list__time">免费</span>
+          </li>
+          <li>
+            <span class="live-list__day">台上 <em>ON STAGE</em></span>
+            <span class="live-list__act">一台旧钢琴、一把木竖琴 <em>Piano &amp; Harp</em></span>
+            <span class="live-list__time">也可自带</span>
+          </li>
+          <li>
+            <span class="live-list__day">时间 <em>WHEN</em></span>
+            <span class="live-list__act">营业时间里，插空就上 <em>Fri &amp; Sat</em></span>
+            <span class="live-list__time">19:00 – 23:00</span>
+          </li>
+          <li>
+            <span class="live-list__day">听众 <em>LISTEN</em></span>
+            <span class="live-list__act">坐下听就好，不必鼓掌 <em>Just Listen</em></span>
+            <span class="live-list__time">随意</span>
+          </li>
+        </ul>
+
+        <p class="live__note reveal">没有节目单，也不排场次。有人上去弹，就安静听一会儿；没人弹，店里也一直有唱片。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 留言簿 ============ -->
+  <section class="section guestbook" id="guestbook" aria-labelledby="gbTitle">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow eyebrow--light reveal"><span class="rule"></span>GUEST BOOK</p>
+          <h2 class="section__title section__title--light reveal" id="gbTitle">留言簿</h2>
+        </div>
+        <p class="section__sub reveal" id="gbSummary">门口那本翻旧了的留言簿，这里抄了一份。</p>
+      </div>
+
+      <div class="gb-list reveal" id="gbList"></div>
+
+      <div class="gb-pager reveal" id="gbPager"></div>
+    </div>
+  </section>
+
+  <!-- ============ 到店指南 ============ -->
+  <section class="section visit" id="visit">
+    <div class="wrap visit__grid">
+      <div class="visit__main reveal">
+        <p class="eyebrow"><span class="rule"></span>FIND US</p>
+        <h2 class="section__title">到店指南</h2>
+        <p class="visit__desc">
+          点灯之地在海雾村 6 区 6 号房。周末的晚上，门口会亮着一盏灯，推门进来就是。
+        </p>
+
+        <div class="visit-card">
+          <div class="visit-card__head">
+            <span>LAMPLIGHTER · ADDRESS</span>
+            <span>NO. 06-06</span>
+          </div>
+          <p class="visit-card__big">海雾村<br />6 区 6 号房</p>
+          <dl class="visit-card__body">
+            <div><dt>服务器</dt><dd>拂晓之间</dd></div>
+            <div><dt>住宅区</dt><dd>海雾村 · 第 6 区</dd></div>
+            <div><dt>营业</dt><dd>周五、周六 19:00 – 23:00</dd></div>
+            <div><dt>门票</dt><dd>免费 · 直接推门进来</dd></div>
+          </dl>
+          <div class="visit-card__foot">
+            <span>门口留言簿可留言，也可约包场</span>
+            <button class="link-btn js-copy-address" type="button">
+              复制地址
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="visit__aside reveal">
+        <div class="map-card">
+          <button class="map-pin" type="button" aria-label="海雾村 6 区 6 号房，查看位置说明">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-6.4 8-12.5A8 8 0 0 0 4 9.5C4 15.6 12 22 12 22Z"/><circle cx="12" cy="9.5" r="2.8"/></svg>
+            <span class="map-tip" role="tooltip">
+              <b>海雾村 6 区 6 号房</b>
+              <em>6-6 · 海雾村住宅区 · 看到门口的灯就推门</em>
+            </span>
+          </button>
+        </div>
+
+        <div class="visit__info">
+          <div>
+            <h4>怎么找到我们</h4>
+            <p>传送至拂晓之间海雾村 6 区「海雾村南区」以太之光，朝北走，右手边第一个 M 房，进门即可。</p>
+          </div>
+          <div>
+            <h4>到店须知</h4>
+            <p>每周五、周六 19:00–23:00 营业，其余时间房屋关闭。演出时请收起坐骑与宠物，店内请勿使用技能特效。</p>
+          </div>
+          <div>
+            <h4>包场与活动</h4>
+            <p>生日、部队聚会、婚礼后的续摊都欢迎。提前一周在门口留言簿留言，或在店内找店长。</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <span class="brand__mark brand__mark--footer">DL</span>
+      <p class="footer__name">点灯之地 <em>LAMPLIGHTER</em></p>
+      <p class="footer__since">SINCE 2021 · MIST</p>
+    </div>
+    <div class="footer__col">
+      <h5>到店</h5>
+      <p>拂晓之间 · 海雾村</p>
+      <p>6 区 6 号房</p>
+    </div>
+    <div class="footer__col">
+      <h5>营业</h5>
+      <p>周五、周六 19:00 – 23:00</p>
+      <p>其余时间店休</p>
+    </div>
+    <div class="footer__col">
+      <h5>逛逛</h5>
+      <p><a href="#menu">酒单</a> / <a href="#live">现场</a> / <a href="#services">服务</a></p>
+      <p><a href="#visit">到店</a> / <a href="#about">关于</a></p>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2026</span> 点灯之地 LAMPLIGHTER. 游戏内玩家自建酒吧，非官方站点。</p>
+    <p>理性饮酒 · 请遵守游戏社区规范</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/services.js?v=71"></script>
+<script src="js/services-view.js?v=69"></script>
+<script src="js/menu.js?v=72"></script>
+<script src="js/menu-view.js?v=72"></script>
+<script src="js/messages.js?v=68"></script>
+<script src="js/guestbook.js?v=68"></script>
+<script src="js/main.js?v=69"></script>
+</body>
+</html>

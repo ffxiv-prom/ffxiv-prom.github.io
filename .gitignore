@@ -1,0 +1,7 @@
+.chrome-tmp*
+.DS_Store
+Thumbs.db
+debug.log
+
+# 游戏内原始截图：只在本地做素材源，处理后的成品在 assets/img/
+ff14screenshot/
