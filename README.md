@@ -53,7 +53,7 @@ retro-bar-site/
 │  ├─ live-bard.jpg       现场（开放舞台）：有人在弹竖琴
 │  ├─ map-mist.jpg        到店指南：游戏内海雾村地图（裁切、去 UI、做旧）
 │  └─ neon-sign.jpg       早期占位图（已不在页面引用）
-├─ ff14screenshot/        游戏内原始截图（shot-01 … shot-06，未处理）
+├─ ff14screenshot/        游戏内原始截图（shot-01 … shot-07，未处理；已在 .gitignore 里，只在本地保留）
 ├─ tools/process_shots.py 截图处理脚本：去顶部 UI、裁 4:3、提亮、暖调、颗粒、暗角
 └─ README.md
 ```
