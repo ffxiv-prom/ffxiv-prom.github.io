@@ -169,20 +169,43 @@
   };
 
   var DAY_NAMES = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
-  var TONIGHT = {
-    0: { title: '今日店休', sub: '周五 19:00 营业' },
-    1: { title: '今日店休', sub: '周五 19:00 营业' },
-    2: { title: '今日店休', sub: '周五 19:00 营业' },
-    3: { title: '今日店休', sub: '周五 19:00 营业' },
-    4: { title: '今日店休', sub: '明晚 19:00 营业' },
-    5: { title: '照常营业', sub: '安静坐着，也挺好' },
-    6: { title: '照常营业', sub: '安静坐着，也挺好' }
-  };
 
   function pad(n) { return n < 10 ? '0' + n : String(n); }
   function fmtMinutes(m) {
     var mm = m % 1440;
     return pad(Math.floor(mm / 60)) + ':' + pad(mm % 60);
+  }
+
+  // 下一次营业是哪个星期几
+  function nextOpenDay(from) {
+    for (var i = 1; i <= 7; i++) {
+      var d = (from + i) % 7;
+      if (SCHEDULE[d]) return d;
+    }
+    return 5;
+  }
+
+  // 首屏卡片文案：营业前 / 营业中 / 营业后，非营业日提示下一次
+  function getCardCopy(now) {
+    var day = now.getDay();
+    var minutes = now.getHours() * 60 + now.getMinutes();
+    var today = SCHEDULE[day];
+
+    if (today) {
+      if (minutes < today[0]) {
+        return { title: fmtMinutes(today[0]), sub: '开始营业，不见不散' };
+      }
+      if (minutes < today[1]) {
+        return { title: '营业中', sub: '欢迎来访' };
+      }
+      return { title: '今日份营业已结束', sub: '欢迎下次再来' };
+    }
+
+    var nd = nextOpenDay(day);
+    return {
+      title: DAY_NAMES[nd] + ' ' + fmtMinutes(SCHEDULE[nd][0]),
+      sub: '开始营业，不见不散'
+    };
   }
 
   function getOpenState(now) {
@@ -211,9 +234,16 @@
     var heroStatus = $('#heroStatus');
     var statusText = $('#statusText');
 
+    var nowDay = now.getDay();
+    var nowMin = now.getHours() * 60 + now.getMinutes();
+    var todaySpan = SCHEDULE[nowDay];
+    var label = state.open
+      ? '营业中'
+      : (!todaySpan ? '店休' : (nowMin < todaySpan[0] ? '即将营业' : '已打烊'));
+
     [pill, heroStatus].forEach(function (el) {
       if (!el) return;
-      el.textContent = state.open ? '营业中' : '已打烊';
+      el.textContent = label;
       el.classList.toggle('is-closed', !state.open);
     });
 
@@ -229,9 +259,9 @@
     }
 
     var heroAct = $('.hero__card-act');
-    var tonight = TONIGHT[now.getDay()];
-    if (heroAct && tonight) {
-      heroAct.innerHTML = tonight.title + '<br /><em>' + tonight.sub + '</em>';
+    if (heroAct) {
+      var copy = getCardCopy(now);
+      heroAct.innerHTML = copy.title + '<br /><em>' + copy.sub + '</em>';
     }
 
     var list = $$('#hoursList li');
