@@ -5,3 +5,7 @@ debug.log
 
 # 游戏内原始截图：只在本地做素材源，处理后的成品在 assets/img/
 ff14screenshot/
+
+# 本地调试截图、样式备份，不进仓库
+.shots/
+css/*.bak

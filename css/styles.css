@@ -1587,11 +1587,122 @@ button { font: inherit; color: inherit; cursor: pointer; }
   letter-spacing: 0.1em;
   color: rgba(244, 232, 211, 0.4);
 }
-@media (max-height: 880px) {
-  .gb-list { min-height: 400px; }
-  .gb-item { padding: 10px 0 8px 40px; }
-  .gb-item__text { font-size: 13px; line-height: 1.6; }
-  .gb-pager { margin-top: 20px; padding-top: 16px; }
+/* ================= 矮屏适配 =================
+   一屏装不下的情况主要出现在 1536×864 / 1920×1080 这类 16:9 屏上：
+   扣掉浏览器工具栏后可用高度只有 760~980px，而各屏内容实高 800~920px。
+   这里按高度分两档收紧纵向节奏，保证内容完整落在屏内。 */
+@media (max-height: 1000px) {
+  :root { --header-h: 78px; }
+
+  .section { padding: 26px 0; }
+  .section__title { font-size: clamp(28px, 3.4vw, 44px); }
+  .section__head { margin-bottom: clamp(18px, 2.4vw, 30px); }
+  .eyebrow { margin-bottom: 10px; }
+
+  /* 首屏 */
+  .hero { padding: 34px 0 30px; }
+  .hero__title { margin-bottom: 16px; }
+  .hero__cn { font-size: clamp(48px, 7vw, 92px); }
+  .hero__en { font-size: clamp(17px, 2.2vw, 26px); margin-top: 10px; }
+  .hero__lead { line-height: 1.9; margin-bottom: 18px; }
+  .hero__meta { margin-bottom: 22px; }
+  .hero__card { padding: 20px 22px; }
+
+  /* 关于 */
+  .about__grid { gap: clamp(26px, 4vw, 52px); }
+  .about__media { padding-bottom: 24px; }
+  .photo-wall > img { aspect-ratio: 16 / 11; }
+  .stats { margin-top: 20px; }
+  .stats li { padding: 20px 16px 4px; }
+  .stats li::before { top: 16px; bottom: 4px; }
+  .dropcap::first-letter { font-size: 42px; }
+  .quote { margin-top: 16px; padding-top: 14px; }
+
+  /* 营业时间 */
+  .hours__grid { gap: clamp(24px, 3.4vw, 48px); }
+  .hours__desc { margin-top: 16px; }
+  .hours__status { margin: 18px 0 22px; }
+  .hours__contact { padding-top: 18px; }
+  .hours-list li { padding: 11px 0; }
+
+  /* 服务项目 */
+  .service-grid { gap: 14px; }
+  .service-card { padding: 20px 20px 16px; }
+  .service-card__icon { width: 24px; height: 24px; margin-bottom: 10px; }
+  .service-card h3 { font-size: 18px; }
+  .service-card__en { margin: 4px 0 8px; }
+  .service-card__desc { font-size: 12.5px; line-height: 1.6; margin-bottom: 12px; }
+  .service-card__price { padding-top: 10px; }
+  .service-card__no { font-size: 56px; }
+
+  /* 酒单 */
+  .menu { padding: 18px 0; }
+  .menu-tabs { margin-bottom: 12px; }
+  .menu-tab { padding: 7px 18px; font-size: 12px; }
+  .menu-book__col { padding: 16px 18px; }
+  .menu-list { height: calc(100svh - var(--header-h) - 292px); min-height: 170px; }
+  .menu-item { padding: 10px 0; }
+  .aside-card { padding: 20px 20px; }
+  .menu-book__aside { gap: 14px; }
+
+  /* 现场 */
+  .live__grid { gap: clamp(24px, 4vw, 48px); }
+  .live-list li { padding: 11px 0; }
+  .live__desc { margin-bottom: 20px; }
+
+  /* 留言簿 */
+  .gb-list { min-height: min(400px, calc(100svh - var(--header-h) - 250px)); gap: 10px clamp(20px, 2.6vw, 40px); }
+  .gb-item { padding: 9px 0 7px 38px; }
+  .gb-item__text { font-size: 13px; line-height: 1.58; }
+  .gb-pager { margin-top: 16px; padding-top: 14px; }
+
+  /* 到店 */
+  .visit__grid { gap: clamp(24px, 3.6vw, 48px); }
+  .visit__desc { margin: 16px 0 22px; }
+  .visit-card__head { padding: 18px 20px; }
+  .visit-card__body { padding: 16px 20px 18px; }
+  .map-card { max-height: 320px; }
+}
+
+@media (max-height: 790px) {
+  :root { --header-h: 70px; }
+
+  .section { padding: 18px 0; }
+  .section__title { font-size: clamp(24px, 2.9vw, 34px); }
+  .section__head { margin-bottom: 12px; }
+  .eyebrow { margin-bottom: 6px; font-size: 10px; }
+
+  .hero { padding: 20px 0 22px; }
+  .hero__cn { font-size: clamp(40px, 6vw, 74px); }
+  .hero__lead { line-height: 1.8; margin-bottom: 14px; }
+  .hero__meta { margin-bottom: 18px; }
+  .hero__scroll { display: none; }
+
+  .photo-wall > img { aspect-ratio: 16 / 10; }
+  .about__media { padding-bottom: 16px; }
+  .stats { margin-top: 14px; }
+  .stats li { padding: 14px 12px 2px; }
+  .quote { margin-top: 12px; padding-top: 12px; }
+
+  .hours-list li { padding: 8px 0; }
+  .hours__status { margin: 12px 0 14px; }
+
+  .service-card { padding: 16px 16px 12px; }
+  .service-card__desc { margin-bottom: 8px; }
+  .service-card__icon { display: none; }
+
+  .menu { padding: 14px 0; }
+  .menu-list { height: calc(100svh - var(--header-h) - 258px); min-height: 150px; }
+  .menu-item { padding: 8px 0; }
+  .menu-book__aside { gap: 12px; }
+
+  .live-list li { padding: 8px 0; }
+
+  .gb-item { padding: 7px 0 6px 32px; }
+  .gb-item__text { font-size: 12.5px; line-height: 1.5; }
+  .gb-pager { margin-top: 12px; padding-top: 12px; }
+
+  .map-card { max-height: 260px; }
 }
 
 /* ================= 响应式 ================= */
